@@ -1,0 +1,20 @@
+Domain: NMG.com
+
+Created four Organizational Units:
+- Finance
+- HR
+- IT
+- Operations
+
+Created a Global Security group inside each OU:
+- Finance → Finance-Users
+- HR → HR-Users
+- IT → IT-Users
+- Operations → Operations-Users
+
+Purpose of each OU:
+- Finance organizes accounts for accounting, budgeting, and payroll.
+- HR organizes accounts for recruiting, benefits, and personnel management.
+- IT organizes accounts for technical support and systems administration.
+- Operations organizes accounts for daily business operations.
+Date Completed: 12/11/2026
