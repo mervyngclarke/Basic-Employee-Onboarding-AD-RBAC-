@@ -27,6 +27,6 @@
 
 ## Key Accomplishments
 * Built NMG.com domain from scratch
-* [Add your second key accomplishment here]
-* [Add your third key accomplishment here]
+* Created four departmental OUs, four security groups, and 15 user accounts.
+* Resolved ticket NMG-0047 and documented Jane Cooper’s corrected OU and group membership.
 
