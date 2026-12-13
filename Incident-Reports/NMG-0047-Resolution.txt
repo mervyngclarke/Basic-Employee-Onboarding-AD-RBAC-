@@ -1,0 +1,17 @@
+Ticket number: NMG-0047
+Affected user: Jane Cooper (jcooper@NMG.com)
+
+Issue reported:
+Jane was unable to access HR shared resources. Her desktop policies and mapped drives differed from those of her HR teammates.
+
+Root cause:
+Investigation found Jane in the Operations OU instead of the HR OU. Her group memberships were Domain Users and Operations-Users, and she was missing HR-Users membership. These settings did not match her HR Payroll Specialist role and were consistent with the reported access and policy issues.
+
+Fix applied:
+Moved Jane's account from the Operations OU to the HR OU. Removed her Operations-Users membership and added her to HR-Users to align her department group membership with her role.
+
+Verification:
+After refreshing Active Directory Users and Computers, confirmed Jane's account appeared in the HR OU. Confirmed her corrected HR-Users membership and independently checked the HR-Users Members list, where Jane was present. Saved screenshots showing the corrected OU placement and group membership, including Jane alongside her HR teammates. Verification covered the Active Directory configuration. Resource access, mapped drives, and desktop policy behavior in Jane's session remain untested.
+
+Date resolved: December 11, 2026
+Resolved by: Mervyn Clarke
