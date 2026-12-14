@@ -14,7 +14,6 @@
 * Windows Server
 * Active Directory Domain Services
 * VirtualBox
-* UTM
 * RBAC
 * GitHub
 
