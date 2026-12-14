@@ -8,7 +8,7 @@
 * I built the NMG.com Active Directory domain and organized accounts into Finance, HR, IT, and Operations OUs. I created departmental Global Security groups and assigned 15 users directly to their corresponding groups, establishing a flat RBAC structure. Consistent usernames, UPNs, job titles, and department attributes made provisioning easier to verify. I also resolved a simulated support ticket by correcting Jane Cooper’s OU placement and group membership, then documented the changes with screenshots and a resolution report.
 
 ## Video Walkthrough
-https://github.com/mervyngclarke/Basic-Employee-Onboarding-AD-RBAC-/blob/main/README.md
+[https://github.com/mervyngclarke/Basic-Employee-Onboarding-AD-RBAC-/blob/main/README.md](https://www.loom.com/share/d2b347a1fb124251bceaa6c5bbfb99b1)
 
 ## Tools Used
 * Windows Server
